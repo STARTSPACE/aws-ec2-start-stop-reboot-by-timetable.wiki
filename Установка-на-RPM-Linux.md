@@ -1,1 +1,1 @@
-Страница находится в стадии разработки
+![Under construction](https://www.startspace.ru/under_construction.png)
