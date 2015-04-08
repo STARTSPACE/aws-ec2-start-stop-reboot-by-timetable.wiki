@@ -1,5 +1,4 @@
 ![STARTSPACE Logo](https://www.startspace.ru/logo-github.png)
-
 # Старт, Стоп и Перезапуск на AWS
 Разработано   **[STARTSPACE - корпоративное облако приложений 1С, SQL & WEB] (https://www.startspace.ru)**
 
