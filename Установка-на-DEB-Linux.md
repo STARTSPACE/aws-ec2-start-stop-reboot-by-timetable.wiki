@@ -1,7 +1,7 @@
 ### ВНИМАНИЕ!
-Данный порядок установки предполагает, что Вы настраиваете **задания для инстанций из одного региона**. Если Вам необходимо управлять инстанциями из разных регионов, то смотрите комментарии ниже
+Данный порядок установки предполагает, что Вы настраиваете **задания для инстанций из одного региона**. Если Вам необходимо управлять инстанциями из разных регионов, то смотрите [FAQ Ru](https://github.com/STARTSPACE/aws-ec2-start-stop-reboot-by-timetable/wiki/FAQ-Ru).
 
-Средствами AWS Console или AWS CLI создайте инстанцию с операционной системой Ubuntu 14.04 (LTS). Подключиться к ней можно с использованием PuTTY или MobaXterm. Более подробно можно почитать на портале документации AWS, [Connect to Your Instance] (http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-connect-to-instance-linux.html)
+Средствами Консоли AWS или AWS CLI создайте инстанцию с операционной системой Ubuntu 14.04 (LTS). Подключиться к ней можно с использованием PuTTY или MobaXterm. Более подробно можно почитать на портале документации AWS, [Connect to Your Instance] (http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-connect-to-instance-linux.html)
 
 Обновляем операционную систему и установленные утилиты
 ```
@@ -81,11 +81,6 @@ $ sudo chmod -R 777 /awslog
 Устанавливаем комплект скриптов
 ```
 $ git clone https://github.com/STARTSPACE/aws-ec2-start-stop-reboot-by-timetable.git ~/aws/automation
-```
-
-Переходим в рабочую директорию
-```
-$ cd ~/aws
 ```
 
 Устанавливаем права на исполнение файлов
